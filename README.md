@@ -1,6 +1,9 @@
 #Bài Kiểm Tra Số 2
+
 *Tên*: Trịnh Khôi Nguyên
+
 *Lớp*: D19CNPM5
+
 *MSV*: 24810310429
 
 *Bài 1:*
