@@ -1,0 +1,15 @@
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\bin\Debug\net10.0-windows\Bai3_SupermarketMDI.exe
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\bin\Debug\net10.0-windows\Bai3_SupermarketMDI.deps.json
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\bin\Debug\net10.0-windows\Bai3_SupermarketMDI.runtimeconfig.json
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\bin\Debug\net10.0-windows\Bai3_SupermarketMDI.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\bin\Debug\net10.0-windows\Bai3_SupermarketMDI.pdb
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.AssemblyInfoInputs.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.AssemblyInfo.cs
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.csproj.CoreCompileInputs.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\refint\Bai3_SupermarketMDI.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.pdb
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_SupermarketMDI.genruntimeconfig.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\ref\Bai3_SupermarketMDI.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai3_SupermarketMDI\obj\Debug\net10.0-windows\Bai3_Sup.E5B4FE6F.Up2Date

@@ -1,0 +1,15 @@
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\bin\Debug\net10.0-windows\Bai2_InventoryManager.deps.json
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\bin\Debug\net10.0-windows\Bai2_InventoryManager.runtimeconfig.json
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\bin\Debug\net10.0-windows\Bai2_InventoryManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\bin\Debug\net10.0-windows\Bai2_InventoryManager.pdb
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.AssemblyInfoInputs.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.AssemblyInfo.cs
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.csproj.CoreCompileInputs.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\refint\Bai2_InventoryManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.pdb
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_InventoryManager.genruntimeconfig.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\ref\Bai2_InventoryManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\bin\Debug\net10.0-windows\Bai2_InventoryManager.exe
+D:\Code\WinForms_Ba_Bai_NET10\Bai2_InventoryManager\obj\Debug\net10.0-windows\Bai2_Inv.464493BE.Up2Date
