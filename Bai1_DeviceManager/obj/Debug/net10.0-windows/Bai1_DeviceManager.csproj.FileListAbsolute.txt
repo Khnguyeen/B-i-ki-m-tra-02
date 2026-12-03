@@ -1,0 +1,15 @@
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\bin\Debug\net10.0-windows\Bai1_DeviceManager.exe
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\bin\Debug\net10.0-windows\Bai1_DeviceManager.deps.json
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\bin\Debug\net10.0-windows\Bai1_DeviceManager.runtimeconfig.json
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\bin\Debug\net10.0-windows\Bai1_DeviceManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\bin\Debug\net10.0-windows\Bai1_DeviceManager.pdb
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.AssemblyInfoInputs.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.AssemblyInfo.cs
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.csproj.CoreCompileInputs.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\refint\Bai1_DeviceManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.pdb
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_DeviceManager.genruntimeconfig.cache
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\ref\Bai1_DeviceManager.dll
+D:\Code\WinForms_Ba_Bai_NET10\Bai1_DeviceManager\obj\Debug\net10.0-windows\Bai1_Dev.D5AC2B64.Up2Date
